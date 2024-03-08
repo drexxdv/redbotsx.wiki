@@ -1,1 +1,1 @@
-Welcome to the redbotsx wiki!
+Inicio de la guia de RedBots
